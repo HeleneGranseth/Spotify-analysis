@@ -1,5 +1,3 @@
-# Spotify-analysis
-
 # Spotify music analysis
 
 ## About the project
@@ -61,11 +59,11 @@ This makes it possible to compare the median and variation in popularity, rather
 
 # How to run the project
 
-- 1. Download the Spotify Tracks Dataset from Kaggle
-- 2. Save the CVS file as "dataset.cvs" in a project folder
-- 3. Open "Analysis.ipynb" in VS Code or Jupiter Notebook
-- 4. Update the file path in the notebook according to where the file is stored
-- 5. Run the cells in order
+-  Download the Spotify Tracks Dataset from Kaggle
+-  Save the CVS file as "dataset.cvs" in a project folder
+-  Open "Analysis.ipynb" in VS Code or Jupiter Notebook
+-  Update the file path in the notebook according to where the file is stored
+-  Run the cells in order
 
 The dataset is not included in this GitHub repository
 
