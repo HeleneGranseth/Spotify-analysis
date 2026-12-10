@@ -72,3 +72,9 @@ The dataset is not included in this GitHub repository
 The project code is licensed under the GNU General Public License v3.0. See the LICENSE file.
 
 The Spotify dataset is provided separately through Kaggle and has its own terms. 
+
+# AI Declaration
+
+I have used ChatGpt (Open AI GPT-6.2) as a support tool during this project. It has helped me with debugging the code and structure the documentation.
+
+I have reviewd and adapted the suggestions to my project and take responsibility for the final analysis and results 
