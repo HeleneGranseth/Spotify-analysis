@@ -107,6 +107,6 @@ The Spotify dataset is provided separately through Kaggle and has its own terms.
 
 # AI Declaration
 
-I have used ChatGpt (Open AI GPT-6.2) as a support tool during this project. It has helped me with debugging and structure the documentation.
+I have used ChatGpt (Open AI GPT-6.2) as a support tool during this project. It has been used for debugging, understanding Python code and structuring the documentation.
 
 I have reviewed and adapted the suggestions to my project and take responsibility for the final analysis and results 
